@@ -1,0 +1,6 @@
+{
+  "name": "Süper Lig Menajerlik 2026",
+  "description": "FM24 ağırlıklı nitelik matematiği, Miracle1 taktik dinamikleri, transfer pazarı, çift devreli lig simülasyonu ve 2D canlı maç motoruna sahip gerçekçi bir Türkçe Süper Lig menajerlik oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
